@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Easy CTF</title>
+</head>
+
+<bsody>
+
+<h1>Welcome to easy CTF</h1>
+
+<p>Find the hidden flag</p>
+<p>Instructions:</p>
+<p>Find the hidden flag and submit the flag.</p>
+<p style="display:none;">flag{fake_flag_try_again}</p>
+
+<!-- Real flag: flag{easy_ctf_real_flag} -->
+<h2>Submit Flag</h2>
+
+<input id="flagInput" placeholder="Enter flag">
+<button onclick="checkFlag()">Submit</button>
+
+<p id="result"></p>
+
+<script>
+function checkFlag() {
+  let flag = document.getElementById("flagInput").value.trim();
+
+  if (flag === "flag{easy_ctf_real_flag}") {
+    document.getElementById("result").innerHTML = "Correct Flag!";
+  } else {
+    document.getElementById("result").innerHTML = "Wrong Flag!";
+  }
+}
+</script>
+</body>
